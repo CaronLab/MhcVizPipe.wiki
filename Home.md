@@ -3,4 +3,5 @@
 1. Installation
    - Third-party software
    - MhcVizPipe
-2. Usage
+2. Changing settings
+3. Usage
