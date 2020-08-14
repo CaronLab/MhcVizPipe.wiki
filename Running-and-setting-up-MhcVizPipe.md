@@ -55,3 +55,6 @@ If for some reason the settings get messed up, you can go back to the defaults b
 accidentally click the defaults button after you set everything up,
 you can always click "Cancel" and everything will be okay.
 
+## Go!
+
+Now you can [run MVP!](Usage.md)
