@@ -12,4 +12,5 @@ A nice little welcome message should pop up followed by some server-ish looking 
 
 Now you should be seeing MhcVizPipe for the first time, and it is running on your computer!
 
-Before you 
+Before you try to run anything, you need to configure MVP's settings. To do so, click the "Settings" button in the upper-right corner of the screen.
+
