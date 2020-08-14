@@ -27,4 +27,4 @@ The readme files that come with the tools have pretty good installation instruct
 
 You now have a choice: copy the files you just edited to somewhere on your PATH, or don't. PATH??? It it a list of special folders and files you can access directly from the command line from anywhere! Usually locations like /usr/bin or /bin are on your path (along with bunches of others). It's super handy, but you really do not want to deal with this you do not need to because we are going to tell MVP where to find the tools.
 
-The readme files for the above software also have instructions on how to test that they are working properly. It involves running the tool on some test data that comes along with it and making sure the results match an example result file.
+The readme files for the above software also have instructions on how to test that they are working properly. It involves running the tool on some test data that comes along with it and making sure the results match an example result file. You really should do this just to make sure everything is good.
