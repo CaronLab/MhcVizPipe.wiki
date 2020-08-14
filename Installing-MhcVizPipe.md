@@ -14,4 +14,4 @@ It might chug for a bit. When it is done, **BOOM!** You now have (hopefully) a f
 
 See? That was the shortest step in the Wiki!
 
-Now you are ready to [run MVP for the first time and set up the, er, settings.](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Setting-up-MhcVizPipe)
+Now you are ready to [run MVP for the first time and set up the... er, settings.](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Setting-up-MhcVizPipe)
