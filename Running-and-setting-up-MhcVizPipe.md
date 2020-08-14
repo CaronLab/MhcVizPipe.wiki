@@ -32,7 +32,7 @@ to do is point each variable toward something that will start the respective sof
 If the tools are in your PATH, you can probably leave the defaults because they will start 
 up the respective programs if they are in the PATH. If they aren't, then you
 need to point them at the files you edited in the
-[installing third-party software section.](Installation-of-third-party-software.md) What this means, is 
+[installing third-party software section.](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Installation-of-third-party-software) What this means, is 
 you need to change the text on the right side of the equals signs (i.e. =). For example, on my
 computer I would set up the NetMHCpan variable like this:
 
@@ -57,4 +57,4 @@ you can always click "Cancel" and everything will be okay.
 
 ## Go!
 
-Now you can [run MVP!](Usage.md)
+Now you can [run MVP!](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Usage)
