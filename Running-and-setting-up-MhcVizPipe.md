@@ -1,6 +1,7 @@
 # Running MhcVizPipe for the first time
 
-From the terminal (okay, okay... so you do need to use the terminal every time you want to run it, but it's super simple) type in the following:
+From the terminal (okay, okay... so you do need to use the terminal every time you want to run it,
+but it's super simple!) type in the following:
 ```
 python -m MhcVizPipe.gui
 ```
@@ -50,11 +51,27 @@ and forget it. If you want to access these files you should put it somewhere in 
 Do not every change the section headers (the things in brackets) or anything to the left of an
 equals sign. If you do, things will not run correctly.
 
-If for some reason the settings get messed up, you can go back to the defaults by clicking 
-"Load Defaults". Note that the changes will not be applied until you click "Done", so if you
-accidentally click the defaults button after you set everything up,
-you can always click "Cancel" and everything will be okay.
+Note that nothing gets applied until you click "Done", so you can always click "Cancel" if you want
+to revert any changes you have made.
+
+If for whatever reason the settings get messed up and MVP stops working correctly,
+you can go back to the defaults by clicking "Load Defaults". Note that the defaults will not 
+be applied until you click "Done".
+
+#### Other settings
+- [ANALYSIS]
+Under this somewhat misnomer of a section header you will find settings related to the
+creation of sequence motif logos. Generally you won't need to change these unless you prefer
+Shannon logos to Kullback-Leibler logos.
+
+- [SERVER]
+You shouldn't usually need to change these settings unless you are setting MVP to run over a local
+network and you want to change the port, or if you have some conflict with a port on your computer
+and you need to change it. Timeout just has to do with how long (in seconds) the server will 
+wait when a task is running, e.g. NetMHCpan or GibbsCluster most likely, before raising an error. The
+default is one hour in case you run something really big that is difficult for GibbsCluster to
+process. Usually this is way more time than you will need.
 
 ## Go!
 
-Now you can [run MVP!](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Usage)
+Now you can [analyze samples with MVP!](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Usage)
