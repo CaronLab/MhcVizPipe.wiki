@@ -27,11 +27,30 @@ netMHCpan for NetMHCpan, etc.). I'll explain this for NetMHCpan, but the others 
    - Open it up with a text editor.
    - Find a line that starts with `setenv NMHOME`. After `setenv NMHOME`, delete the remainder of the line and 
    type the full path to the NetMHCpan folder (i.e. the folder that contains the file you are currently editing). 
-   Note that if you are doing this for GibbsCluster, the thing to look for is `setenv GIBBS`.
+   Note that if you are doing this for GibbsCluster, the thing to look for is `setenv GIBBS`. For example, for 
+   NetMHCpan on my computer, I changed this line
+     ```
+     setenv NMHOME /usr/cbs/packages/netMHCpan/4.0/netMHCpan-4.0
+     ```
+     into this:
+     ```
+     setenv	NMHOME /usr/home/labcaron/Projects/netMHCpan-4.0
+     ```
    - For NetMHCpan and NetMHCIIpan, you also need to look for `setenv TMPDIR`. After this you can choose a 
    location where the program keeps its temporary files. If you have no idea, then use this: `setenv TMPDIR $NMHOME/tmp`. 
-   That tells it to use a folder called `tmp` inside the NMHOME directory you defined above. Whatever you choose 
-   to do, make sure the folder exists, because the programs aren't smart enough to make it for you if it doesn't.
+   That tells it to use a folder called `tmp` inside the NMHOME directory you defined above. That is how I set
+   it up. So for NetMHCpan I would change this line
+   
+      ```
+      setenv  TMPDIR  /scratch
+      ```
+     into this:
+      ```
+      setenv  TMPDIR  $NMHOME/tmp
+      ```
+       Whatever you choose to do, make sure the folder exists, because the programs aren't smart enough to make it 
+       for you if it doesn't. So for the above example, you would create a folder called "tmp" inside your
+       NetMHCpan directory.
 
 You now have a choice: copy the files you just edited to somewhere on your PATH, or don't. PATH??? 
 It it a list of special folders and files you can access directly from the command line from anywhere! 
