@@ -18,7 +18,7 @@ After you click on a link, you are taken to a form to enter your name, email and
 
 After you download the files, unzip them into a location of your choosing.
 
-The readme files that come with the tools have pretty good installation instructions. Here is an overview:
+The readme files that come with the tools have okay installation instructions, but here is an overview with examples:
 - For NetMHCpan and NetMHCIIpan you will have to download a separate data file to put in the directory. They explain in 
 the readme how to do this.
 - For all of the tools, you need to edit the startup script a little. This will be a file in the installation 
