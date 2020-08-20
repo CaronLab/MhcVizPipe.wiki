@@ -1,4 +1,11 @@
 # Welcome to the MhcVizPipe wiki!
+
+This guide will help you install MhcVizPipe and all its dependencies, set up the 
+program parameters and get started running samples. If you are an experienced user of 
+Python and the tools from DTU Health Tech, you can skim through the the python and 
+third-party software installation to make sure your installations meet the requirements. 
+If you are unsure, then start at the top of the contents and work your way through each step.
+
 ### Contents
 1. Installation
    - [Python3.7+](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Python3-Installation)
