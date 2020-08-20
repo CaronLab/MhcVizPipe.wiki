@@ -7,6 +7,7 @@ You need to install the following software from DTU Health Tech for MVP to work 
 
 **_If you already have these softwares installed you can skip all this_**
 
+#### Downloading
 DTU Health Tech has a nice download center: https://services.healthtech.dtu.dk/software.php
 
 To download the software, find it in the list and click on it. Then chose the appropriate version:
@@ -17,6 +18,8 @@ To download the software, find it in the list and click on it. Then chose the ap
 After you click on a link, you are taken to a form to enter your name, email and agree to a license (this is why we can't ship MVP with these tools built in). You will get an email within a few minutes with a download link.
 
 After you download the files, unzip them into a location of your choosing.
+
+#### Installing/setting up
 
 The readme files that come with the tools have okay installation instructions, but here is an overview with examples:
 - For NetMHCpan and NetMHCIIpan you will have to download a separate data file to put in the directory. They explain in 
@@ -37,7 +40,7 @@ netMHCpan for NetMHCpan, etc.). I'll explain this for NetMHCpan, but the others 
      setenv	NMHOME /usr/home/labcaron/Projects/netMHCpan-4.0
      ```
    - For NetMHCpan and NetMHCIIpan, you also need to look for `setenv TMPDIR`. After this you can choose a 
-   location where the program keeps its temporary files. If you have no idea, then use this: `setenv TMPDIR $NMHOME/tmp`. 
+   location where the program keeps its temporary files. If you aren't sure, then use this: `setenv TMPDIR $NMHOME/tmp`. 
    That tells it to use a folder called `tmp` inside the NMHOME directory you defined above. That is how I set
    it up. So for NetMHCpan I would change this line
    
