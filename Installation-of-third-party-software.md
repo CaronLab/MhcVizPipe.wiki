@@ -19,12 +19,28 @@ After you click on a link, you are taken to a form to enter your name, email and
 After you download the files, unzip them into a location of your choosing.
 
 The readme files that come with the tools have pretty good installation instructions. Here is an overview:
-- For NetMHCpan and NetMHCIIpan you will have to download a separate data file to put in the directory. They explain in the readme how to do this.
-- For all of the tools, you need to edit the startup script a little. This will be the file with the same name as the respective piece of software (e.g. gibbscluster). The script actually has decent instructions inside it as to what you need to do, so refer to that as well as the following. I'll explain this for NetMHCpan, but the others are similar.
+- For NetMHCpan and NetMHCIIpan you will have to download a separate data file to put in the directory. They explain in 
+the readme how to do this.
+- For all of the tools, you need to edit the startup script a little. This will be a file in the installation 
+folder with the same name as the respective piece of software (e.g. gibbscluster for GibbsCluster, 
+netMHCpan for NetMHCpan, etc.). I'll explain this for NetMHCpan, but the others are similar.
    - Open it up with a text editor.
-   - Find a line that starts with `setenv NMHOME`. After `setenv NMHOME`, delete the remainder of the line and type the full path to the NetMHCpan folder (i.e. the folder that contains the file you are currently editing). Note that if you are doing this for GibbsCluster, the thing to look for is `setenv GIBBS`.
-   - For NetMHCpan and NetMHCIIpan, you also need to look for `setenv TMPDIR`. After this you can choose a location where the program keeps its temporary files. If you have no idea, then use this: `setenv TMPDIR $NMHOME/tmp`. That tells it to use a folder called `tmp` inside the NMHOME directory you defined above. Whatever you choose to do, make sure the folder exists, because the programs aren't smart enough to make it if it doesn't.
+   - Find a line that starts with `setenv NMHOME`. After `setenv NMHOME`, delete the remainder of the line and 
+   type the full path to the NetMHCpan folder (i.e. the folder that contains the file you are currently editing). 
+   Note that if you are doing this for GibbsCluster, the thing to look for is `setenv GIBBS`.
+   - For NetMHCpan and NetMHCIIpan, you also need to look for `setenv TMPDIR`. After this you can choose a 
+   location where the program keeps its temporary files. If you have no idea, then use this: `setenv TMPDIR $NMHOME/tmp`. 
+   That tells it to use a folder called `tmp` inside the NMHOME directory you defined above. Whatever you choose 
+   to do, make sure the folder exists, because the programs aren't smart enough to make it for you if it doesn't.
 
-You now have a choice: copy the files you just edited to somewhere on your PATH, or don't. PATH??? It it a list of special folders and files you can access directly from the command line from anywhere! Usually locations like /usr/bin or /bin are on your path (along with bunches of others). It's super handy, but you really do not want to deal with this you do not need to because we are going to tell MVP where to find the tools.
+You now have a choice: copy the files you just edited to somewhere on your PATH, or don't. PATH??? 
+It it a list of special folders and files you can access directly from the command line from anywhere! 
+Usually locations like /usr/bin or /bin are on your path (along with bunches of others). On my Ubuntu computer 
+I keep the files for NetMHCpan etc in /usr/bin.
+It's super handy. If you put the netMHCpan file in one of these folders, you can open a terminal anywhere 
+on your computer and just type in `netMHCpan` and the program will run. But you do not want to deal with this 
+you do not need to because we are going to tell MVP where to find the tools.
 
-The readme files for the above software also have instructions on how to test that they are working properly. It involves running the tool on some test data that comes along with it and making sure the results match an example result file. You really should do this just to make sure everything is good.
+The readme files for the above software also have instructions on how to test that they are working properly. 
+It involves running the tool on some test data that comes along with it and making sure the results match an 
+example result file. You really should do this just to make sure everything is good.
