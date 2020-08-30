@@ -1,19 +1,30 @@
 # Welcome to the MhcVizPipe wiki!
 
-This guide will help you install MhcVizPipe and all its dependencies, set up the 
-program parameters and get started running samples. If you are an experienced user of 
-Python and the tools from DTU Health Tech, you can skim through the the python and 
-third-party software installation to make sure your installations meet the requirements. 
-If you are unsure, then start at the top of the contents and work your way through each step.
+This guide will help you install MhcVizPipe and all its dependencies. We have designed 
+the tool to be as easy to install. Briefly, you will have to download NetMHCpan, NetMHCIIpan
+and GibbsCluster from DTU Health Tech. Once that is done you will download [this installation script for
+MhcVizPipe](https://github.com/kevinkovalchik/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place is in a folder 
+with the downloads. After that, all you have to do is run the script!
 
-This is going to involve opening up a terminal/console (i.e. command line) for a few steps, but the things
+This is going to involve opening up a terminal/console (i.e. command line), but the things
 you need to do there are pretty simple and shouldn't be too bad even if you are inexperienced using
-the terminal.
+the terminal. We will give you step-by-step help.
 
-### Contents
-1. Installation
+Note that if you experience issues with the installation script, we also provide some instructions for manually
+installing all the components (see **Not-as-easy Installation** below)
+
+## Contents
+
+#### Easy (automated) installation
+1. [Downloading third-party software](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Downloading-third-party-software)
+2. [Installing MhcVizPipe]((https://github.com/kevinkovalchik/MhcVizPipe/wiki/Easy-install-mhcvizpipe))
+
+#### Not-as-easy (manual) installation
+1. Installing software
    - [Python3.7+](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Python3-Installation)
    - [Third-party software](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Installation-of-third-party-software)
    - [MhcVizPipe](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Installing-MhcVizPipe)
 2. [Setting up MVP](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Running-and-setting-up-MhcVizPipe)
+
+#### Using MhcVizPipe
 3. [Usage](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Usage)
