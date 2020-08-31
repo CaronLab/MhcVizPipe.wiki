@@ -1,6 +1,6 @@
-# Welcome to the MhcVizPipe wiki!
+# Welcome to the MhcVizPipe (MVP) wiki!
 
-This guide will help you install MhcVizPipe and all its dependencies. We have designed 
+This guide will help you install MhcVizPipe (MVP) and all its dependencies. We have designed 
 the tool to be as easy to install. Briefly, you will have to download NetMHCpan, NetMHCIIpan
 and GibbsCluster from DTU Health Tech. Once that is done you will download [this installation script for
 MhcVizPipe](https://github.com/kevinkovalchik/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place is in a folder 

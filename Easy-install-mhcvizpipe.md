@@ -1,18 +1,27 @@
 # Easy installation of MhcVizPipe
 
-This will guide you in how to use our setup utility to install MhcVizPipe and all its requirements, including Python,
-NetMHCpan, NetMHCIIpan, and GibbsCluster.
+This will guide you on how to use our setup utility to install MhcVizPipe and all its requirements, including Python,
+NetMHCpan, NetMHCIIpan, and GibbsCluster. Below you will find both a **"quick version"** (for those comfortable using
+the terminal) and a **"step-by-step version"** (for those who are not as familiar with the terminal) of the installation
+instructions.
 
-#### Starting the installer
+#### Quick version of installation
 
-Here is the **quick version**:
-1. Download [this file](https://github.com/kevinkovalchik/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
+Here is the **quick version** of the installation steps:
+1. Download [the installation script](https://github.com/kevinkovalchik/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
 it in the same directory as your download files from [the previous section](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Downloading-third-party-software).
 2. Open a terminal and navigate to this directory
-3. Invoke this command: `chmod +x ./MhcVizPipe_install.sh`
-4. Invoke this command: `./MhcVizPipe_install.sh`
+3. (Mac OS users only) Invoke this command: `xattr -dr com.apple.quarantine MhcVizPipe_install.sh`
+    - In case the system flags the file as coming from an unverified developer
+4. Invoke this command: `chmod +x ./MhcVizPipe_install.sh`
+    - To allow the file to be executed from the command line
+5. Invoke this command: `./MhcVizPipe_install.sh`
 
-And that's it! However, for those who are not as familiar with using the terminal, here is a **step-by step version**:
+And that's it!
+
+#### Step-by-step version of installation
+
+For those who are not as familiar with using the terminal, here is a **step-by step version**:
 
 1. Download [this file](https://github.com/kevinkovalchik/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
 it in the same directory as your download files from [the previous section](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Downloading-third-party-software).
@@ -36,7 +45,7 @@ on most Linux and Mac systems:
         - The terminal will look something like this:
         
             `% cd `
-    4. In you file browser, find the folder that have all your downloads and the install script in it.
+    4. In your file browser, find the folder that have all your downloads and the install script in it.
     5. Drag the folder into the terminal, just as if you were dragging it into another folder.
         - The path to the folder will appear in the terminal after the "cd ". It should now look something
         like this:
@@ -44,15 +53,23 @@ on most Linux and Mac systems:
             `% cd '~/Home/Documents/mhc_tools'`
     6. Hit enter!
         - Now that folder is open inside your terminal
-3. Now you need to enter two commands into the terminal:
-    1. Type the following carefully: chmod +x ./MhcVizPipe_install.sh
+3. Now you need to enter two or three commands into the terminal:
+    1. **FOR MAC USERS ONLY:** 
+    
+        Type or copy-paste the following command: xattr -dr com.apple.quarantine MhcVizPipe_install.sh
+        1. Now the terminal should look something like:
+        
+            `xattr -dr com.apple.quarantine MhcVizPipe_install.sh`
+        2. Hit enter
+            - Often in Mac OS a downloaded file will be flagged as coming from an unverified developer and the
+            system will not let it run. This avoids that problem.
+    2. Type or copy-paste the following command: chmod +x ./MhcVizPipe_install.sh
         1. Now the terminal should look something like:
         
             `% chmod +x ./MhcVizPipe_install.sh`
         2. Hit enter
-            - Nothing will seem to happen, but what this does is make it so your computer will let you open the
-            file using your terminal.
-    2. Type the following in carefully: ./MhcVizPipe_install.sh
+            - Nothing will seem to happen, but what this does is allow you to execute the file from the command line.
+    3. Type or copy-paste the following command: ./MhcVizPipe_install.sh
         1. Now the terminal should look like:
         
             `% ./MhcVizPipe_install.sh`
