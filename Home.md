@@ -17,7 +17,7 @@ installing all the components (see **Not-as-easy Installation** below)
 
 #### Easy (automated) installation
 1. [Downloading third-party software](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Downloading-third-party-software)
-2. [Installing MhcVizPipe]((https://github.com/kevinkovalchik/MhcVizPipe/wiki/Easy-install-mhcvizpipe))
+2. [Installing MhcVizPipe](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Easy-install-mhcvizpipe)
 
 #### Not-as-easy (manual) installation
 1. Installing software
