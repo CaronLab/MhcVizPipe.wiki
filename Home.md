@@ -18,7 +18,7 @@ with the downloads. After that, all you have to do is run the script and the ins
 
 **The not-so-easy way:**
 
-- If you experience issues with the installation script, or if you prefer to do this sort of thing yourself,
+- If you experience issues with the installation script, or if you prefer to do this sort of thing by yourself,
 we also provide some instructions for manually installing all the components.
 - See **Not-as-easy Installation** below.
 
