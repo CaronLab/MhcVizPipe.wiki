@@ -1,6 +1,6 @@
 # Running MhcVizPipe
 
-Running an analysis (see numbers in figure below):
+Running an analysis (see numbered figure below):
 
 1. Load data by pasting a peptide list into the peptide list section, 
 using the "drag and drop" area, or clicking "Select a File".
@@ -32,4 +32,4 @@ Any of the example fields that don't have information added to them won't be dis
 9. Click the "GO!" button to start your analysis! You will see a loading screen while 
 things are running, followed by a pop-up window with a link to the report.
 
-![Usage](images/usage.png)
+    ![Usage](images/usage.png)

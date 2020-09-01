@@ -1,18 +1,25 @@
 # Installing MhcVizPipe
 
-Before proceeding, be sure you have Python 3.7+ and all the required third-party software. If you have gone through those wiki pages already, good! If not, and you aren't sure if you have everything, please check them out first.
+Before proceeding, be sure you have installed Python 3.7 or higher and all the required third-party software. 
+If you have not done this, see the respective wiki pages:
+- Installing Python
+    - [Mac OS installation](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Python3-Installation-Mac)
+    - [Linux installation](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Python3-Installation-Linux)
+- [Downloading third-party software](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Downloading-third-party-software)
+- [Installing third-party software](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Installation-of-third-party-software)
 
 ## Installing MhcVizPipe
 
-It's super easy! I promise. Open up a terminal (see the [Python installation page](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Python3-Installation) if you closed it and can't find it again) and type in the following:
+It's easy!
+1. Open a terminal
+    - In Linux use the keyboard shortcut `ctrl-alt-t` to do so.
+    - On a Mac search for "terminal" in the Spotlight search and open it.
+2. Type or copy-paste the following into the terminal and hit enter:
+    ```
+    pip3 install MhcVizPipe
+    ```
+   
 
-```
-pip install MhcVizPipe
-```
-(Note that in the [Python installation step](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Python3-Installation) 
-you should have found out if you need to use "pip3" or "pip3.7" or whatever. If it was something
-other than "pip", use that instead of "pip" in the above command.)
+It might chug for a bit. When it is done, **BOOM!** You should have a fully functional installation of MhcVizPipe!
 
-It might chug for a bit. When it is done, **BOOM!** You now have (hopefully) a fully functional installation of MhcVizPipe!
-
-Now you are ready to [run MVP for the first time and set the... er, settings.](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Setting-up-MhcVizPipe)
+Now you are ready to [run MVP for the first time](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Setting-up-MhcVizPipe).
