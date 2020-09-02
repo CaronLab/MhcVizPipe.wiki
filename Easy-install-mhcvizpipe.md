@@ -5,6 +5,10 @@ NetMHCpan, NetMHCIIpan, and GibbsCluster. Below you will find both a quick versi
 the terminal) and a step-by-step version (for those who are not as familiar with the terminal) of the instructions for
 running the installer.
 
+To use the installer, you must have downloaded NetMHCpan, NetMHCIIpan and GibbsCluster. You don't need to install
+them as the installer takes of that for you. If you have not yet downloaded these files, go to the
+[the previous section](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software).
+
 #### Quick version of instructions
 
 Here is the **quick version** of the installation steps:
