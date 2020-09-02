@@ -12,13 +12,13 @@ Pip (which will be used later to install MhcVizPipe). To check this:
 2. Verify if you have Python 3.7 or 3.8 and Pip3 (2 options):
     1. In the terminal, type: Python3 (than hit enter) or Pip3 (than hit enter)
         1. If it returns the good version of Python, good. You got it. You can skip ahead to
-         [**Installing third-party software**](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Installation-of-third-party-software).
+         [**Installing third-party software**](https://github.com/CaronLab/MhcVizPipe/wiki/Installation-of-third-party-software).
          If not, go on to step 3 to install it.
     2. You can also directly look in the bin (a strange place in the brain of the computer where all the programs
     can be seen):
         1. Go to Finder and click on Go to. In the black space, type: /usr/local/bin (hit enter).
         2. If you see Python3.7 or Pip3 in the list of the programs, you’re good. You can skip ahead to
-         [**Installing third-party software**](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Installation-of-third-party-software).
+         [**Installing third-party software**](https://github.com/CaronLab/MhcVizPipe/wiki/Installation-of-third-party-software).
          If you don't see it, go to step 2.1.a to check using the terminal (it is possible that Python is installed somewhere
          else on your computer).
          
@@ -32,4 +32,4 @@ Pip (which will be used later to install MhcVizPipe). To check this:
     3. Hit enter
 
 Congratulations! Python3.7 is installed! Go to the next step: 
-[**Installing third-party software**](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Installation-of-third-party-software).
+[**Installing third-party software**](https://github.com/CaronLab/MhcVizPipe/wiki/Installation-of-third-party-software).

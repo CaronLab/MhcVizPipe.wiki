@@ -28,6 +28,6 @@ this is, but it should only contain the downloads. The contents of this folder s
     - netMHCIIpan-4.0.Linux.tar.gz **_or_** netMHCIIpan-4.0.Darwin.tar
     - netMHCpan-4.1.Linux.tar.gz **_or_** netMHCpan-4.1.Darwin.tar (or the same for version 4.0)
 
-4. Now you are ready to go on the the [**easy install of MhcVizPipe**](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Easy-install-mhcvizpipe)
-or, if you prefer, [**instructions for how to manually install these tools**](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Installation-of-third-party-software)
+4. Now you are ready to go on the the [**easy install of MhcVizPipe**](https://github.com/CaronLab/MhcVizPipe/wiki/Easy-install-mhcvizpipe)
+or, if you prefer, [**instructions for how to manually install these tools**](https://github.com/CaronLab/MhcVizPipe/wiki/Installation-of-third-party-software)
 (only choose this option if you are not doing the easy install).

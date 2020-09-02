@@ -12,7 +12,7 @@ There are two ways to install MhcVizPipe: the **easy** way and the **not-so-easy
 
 - Briefly, you will have to download NetMHCpan, NetMHCIIpan 
 and GibbsCluster from DTU Health Tech. Once that is done you will download [this installation script for
-MhcVizPipe](https://github.com/kevinkovalchik/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place is in a folder 
+MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place is in a folder 
 with the downloads. After that, all you have to do is run the script and the installer should take care of the rest.
 - See the **Easy (automated) installation** section under **Contents** below.
 
@@ -25,17 +25,17 @@ we also provide some instructions for manually installing all the components.
 ## Contents
 
 #### Easy (automated) installation
-1. [Downloading third-party software](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Downloading-third-party-software)
-2. [Installing MhcVizPipe](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Easy-install-mhcvizpipe)
+1. [Downloading third-party software](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software)
+2. [Installing MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Easy-install-mhcvizpipe)
 
 #### Not-as-easy (manual) installation
 1. Installing Python
-    1. [Mac OS installation](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Python3-Installation-Mac)
-    2. [Linux installation](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Python3-Installation-Linux)
-2. [Downloading third-party software](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Downloading-third-party-software)
-3. [Installing third-party software](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Installation-of-third-party-software)
-4. [Installing MhcVizPipe](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Installing-MhcVizPipe)
-5. [Setting up MVP](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Running-and-setting-up-MhcVizPipe)
+    1. [Mac OS installation](https://github.com/CaronLab/MhcVizPipe/wiki/Python3-Installation-Mac)
+    2. [Linux installation](https://github.com/CaronLab/MhcVizPipe/wiki/Python3-Installation-Linux)
+2. [Downloading third-party software](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software)
+3. [Installing third-party software](https://github.com/CaronLab/MhcVizPipe/wiki/Installation-of-third-party-software)
+4. [Installing MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Installing-MhcVizPipe)
+5. [Setting up MVP](https://github.com/CaronLab/MhcVizPipe/wiki/Running-and-setting-up-MhcVizPipe)
 
 #### Using MhcVizPipe
-- [Usage](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Usage)
+- [Usage](https://github.com/CaronLab/MhcVizPipe/wiki/Usage)

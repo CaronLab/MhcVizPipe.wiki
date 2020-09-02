@@ -6,7 +6,7 @@ You should have downloaded the following software from DTU Health Tech:
 - NetMHCIIpan4.0
 - GibbsCluster2.0
 
-If you have not downloaded these yet, go to [Downloading third-party software](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Downloading-third-party-software).
+If you have not downloaded these yet, go to [Downloading third-party software](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software).
 
 ### Installing/setting up
 
@@ -178,3 +178,5 @@ to change to indicate where your files will go:
 4. Now open the other files small.pep.myout (excel file) and the small.pep.out. The content of these files should also be identical if your software is well installed.
 
 Congratulations!  GibbsCluster is installed and functional!
+
+Once all the above software is installed and functional, you can go on to [Installing MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Installing-MhcVizPipe).

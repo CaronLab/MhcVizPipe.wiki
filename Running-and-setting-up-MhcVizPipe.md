@@ -1,7 +1,7 @@
 # Running MhcVizPipe for the first time
 
 The first time you run MhcVizPipe you will need to set a few things up (unless you did the 
-[easy install](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Easy-install-mhcvizpipe),
+[easy install](https://github.com/CaronLab/MhcVizPipe/wiki/Easy-install-mhcvizpipe),
 in which case all this has been done for you!).
 
 #### Starting MhcVizPipe
@@ -42,7 +42,7 @@ If the tools are in your PATH (e.g. you placed them in a `bin` folder during ins
 easy installation script), you can probably leave the defaults because they will start 
 up the respective programs if they are in the PATH. If they aren't, then you
 need to point them at the files you edited in the
-[installing third-party software section.](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Installation-of-third-party-software)
+[installing third-party software section.](https://github.com/CaronLab/MhcVizPipe/wiki/Installation-of-third-party-software)
     - To set the location for each tool, you need to change the text on the right side of the equals signs 
     (i.e. =). For example, on my computer I would set up the variables like this:
 
@@ -88,4 +88,4 @@ process. Usually this is way more time than you will need.
 
 ## Go!
 
-Now you can [analyze samples with MVP!](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Usage)
+Now you can [analyze samples with MVP!](https://github.com/CaronLab/MhcVizPipe/wiki/Usage)

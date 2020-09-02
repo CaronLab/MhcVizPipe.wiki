@@ -8,8 +8,8 @@ instructions.
 #### Quick version of installation
 
 Here is the **quick version** of the installation steps:
-1. Download [the installation script](https://github.com/kevinkovalchik/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
-it in the same directory as your download files from [the previous section](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Downloading-third-party-software).
+1. Download [the installation script](https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
+it in the same directory as your download files from [the previous section](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software).
 2. Open a terminal and navigate to this directory
 3. (Mac OS users only) Invoke this command: `xattr -dr com.apple.quarantine MhcVizPipe_install.sh`
     - In case the system flags the file as coming from an unverified developer
@@ -23,8 +23,8 @@ And that's it!
 
 For those who are not as familiar with using the terminal, here is a **step-by step version**:
 
-1. Download [this file](https://github.com/kevinkovalchik/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
-it in the same directory as your download files from [the previous section](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Downloading-third-party-software).
+1. Download [this file](https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
+it in the same directory as your download files from [the previous section](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software).
 
     The directory should now look like this:
     - gibbscluster-2.0.Linux.tar.gz **_or_** gibbscluster-2.0.Darwin.tar
@@ -94,4 +94,4 @@ The installer will ask you some questions about how to set up your installation:
     - Explaining how to use these tools is beyond the scope of this documentation. If you need help with them,
     just entering the tool command as above will bring up the tool documentation.
     
-Once the installation is finished you are ready to [start using MhcVizPipe](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Usage).
+Once the installation is finished you are ready to [start using MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Usage).
