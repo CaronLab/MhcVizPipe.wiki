@@ -93,3 +93,5 @@ The installer will ask you some questions about how to set up your installation:
     - Do this if you plan on using these tools independent of MhcVizPipe.
     - Explaining how to use these tools is beyond the scope of this documentation. If you need help with them,
     just entering the tool command as above will bring up the tool documentation.
+    
+Once the installation is finished you are ready to [start using MhcVizPipe](https://github.com/kevinkovalchik/MhcVizPipe/wiki/Usage).
