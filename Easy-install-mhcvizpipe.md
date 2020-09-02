@@ -1,11 +1,11 @@
 # Easy installation of MhcVizPipe
 
 This will guide you on how to use our setup utility to install MhcVizPipe and all its requirements, including Python,
-NetMHCpan, NetMHCIIpan, and GibbsCluster. Below you will find both a **"quick version"** (for those comfortable using
-the terminal) and a **"step-by-step version"** (for those who are not as familiar with the terminal) of the installation
-instructions.
+NetMHCpan, NetMHCIIpan, and GibbsCluster. Below you will find both a quick version (for those comfortable using
+the terminal) and a step-by-step version (for those who are not as familiar with the terminal) of the instructions for
+running the installer.
 
-#### Quick version of installation
+#### Quick version of instructions
 
 Here is the **quick version** of the installation steps:
 1. Download [this installation script (https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh)](https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
@@ -19,7 +19,7 @@ it in the same directory as your download files from [the previous section](http
 
 And that's it!
 
-#### Step-by-step version of installation
+#### Step-by-step version of instructions
 
 For those who are not as familiar with using the terminal, here is a **step-by step version**:
 
