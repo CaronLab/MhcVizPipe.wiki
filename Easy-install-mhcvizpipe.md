@@ -83,7 +83,7 @@ The installer will ask you some questions about how to set up your installation:
 - Where do you want to place the MhcVizPipe installation folder?
     - The default is fine unless you have a special way of organizing your software tools.
 - Do you want to place MhcVizPipe in your PATH?
-    - Generally the answer to this should be yes.
+    - The answer to this should be yes.
     - Placing it in your path means that all you need to do to start MVP is open up a terminal and type
     `MhcVizPipe` and hit enter. You don't need to be in a special location or remember a complicated command.
 - Do you want to place NetMHCpan, NetMHCIIpan and GibbsCluster in your PATH?
@@ -94,4 +94,25 @@ The installer will ask you some questions about how to set up your installation:
     - Explaining how to use these tools is beyond the scope of this documentation. If you need help with them,
     just entering the tool command as above will bring up the tool documentation.
     
-Once the installation is finished you are ready to [start using MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Usage).
+Once the installation is finished you should be able to start MhcVizPipe!
+
+#### Starting MhcVizPipe
+
+1. From the terminal type in the following:
+    ```
+    MhcVizPipe
+    ```
+   and hit enter!
+
+2. A nice little welcome message should pop up.
+Somewhere in that message, you will find a web-link. Open it up!
+(note, you probably will have to right-click it to open it).
+
+    ![](images/terminal-at-run-time.png)
+
+3. Now you should be seeing MhcVizPipe for the first time, and it is running on your computer!
+    - If you want, you can bookmark the page that is running MVP. It will be the same address every
+    time you start the program unless you or someone else changes the server parameters in the settings
+    (see below).
+    
+You can now continue to learn how to [use MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Usage).
