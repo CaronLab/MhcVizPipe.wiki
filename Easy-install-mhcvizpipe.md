@@ -8,7 +8,7 @@ instructions.
 #### Quick version of installation
 
 Here is the **quick version** of the installation steps:
-1. Download [the installation script](https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
+1. Download [this installation script (https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh)](https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
 it in the same directory as your download files from [the previous section](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software).
 2. Open a terminal and navigate to this directory
 3. (Mac OS users only) Invoke this command: `xattr -dr com.apple.quarantine MhcVizPipe_install.sh`
@@ -44,35 +44,44 @@ on most Linux and Mac systems:
         - Note that there is a space after "cd".
         - The terminal will look something like this:
         
-            `% cd `
+            ```
+            % cd 
+          ```
+            
     4. In your file browser, find the folder that have all your downloads and the install script in it.
     5. Drag the folder into the terminal, just as if you were dragging it into another folder.
         - The path to the folder will appear in the terminal after the "cd ". It should now look something
         like this:
         
-            `% cd '~/Home/Documents/mhc_tools'`
+            ```
+            % cd '~/Home/Documents/mhc_tools'
+          ```
     6. Hit enter!
         - Now that folder is open inside your terminal
 3. Now you need to enter two or three commands into the terminal:
-    1. **FOR MAC USERS ONLY:** 
-    
-        Type or copy-paste the following command: xattr -dr com.apple.quarantine MhcVizPipe_install.sh
+    1. FOR MAC USERS ONLY: Type or copy-paste the following command: xattr -dr com.apple.quarantine MhcVizPipe_install.sh
         1. Now the terminal should look something like:
         
-            `xattr -dr com.apple.quarantine MhcVizPipe_install.sh`
+            ```
+           xattr -dr com.apple.quarantine MhcVizPipe_install.sh
+            ```
         2. Hit enter
             - Often in Mac OS a downloaded file will be flagged as coming from an unverified developer and the
             system will not let it run. This avoids that problem.
     2. Type or copy-paste the following command: chmod +x ./MhcVizPipe_install.sh
         1. Now the terminal should look something like:
         
-            `% chmod +x ./MhcVizPipe_install.sh`
+            ```
+            % chmod +x ./MhcVizPipe_install.sh
+           ```
         2. Hit enter
             - Nothing will seem to happen, but what this does is allow you to execute the file from the command line.
     3. Type or copy-paste the following command: ./MhcVizPipe_install.sh
         1. Now the terminal should look like:
         
-            `% ./MhcVizPipe_install.sh`
+            ```
+            % ./MhcVizPipe_install.sh
+           ```
             
         2. Hit enter
             - The install script should now start!
