@@ -12,7 +12,7 @@ them as the installer takes of that for you. If you have not yet downloaded thes
 #### Quick version of instructions
 
 Here is the **quick version** of the installation steps:
-1. Download [this installation script (https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh)](https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
+1. Right-click and choose "save link as" to download [this installation script](https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
 it in the same directory as your download files from [the previous section](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software).
 2. Open a terminal and navigate to this directory
 3. (Mac OS users only) Invoke this command: `xattr -dr com.apple.quarantine MhcVizPipe_install.sh`
@@ -25,9 +25,11 @@ And that's it!
 
 #### Step-by-step version of instructions
 
-For those who are not as familiar with using the terminal, here is a **step-by step version**:
+For those who are not as familiar with using the terminal, here is a **step-by step version**. It will help to 
+read through all the steps before you start so you know what to expect and don't miss anything.
 
-1. Download [this file](https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
+1. Download [this file](https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh) (you probably need
+to right-click and choose "save link as") and place
 it in the same directory as your download files from [the previous section](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software).
 
     The directory should now look like this:

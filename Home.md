@@ -12,8 +12,9 @@ There are two ways to install MhcVizPipe: the **easy** way and the **not-so-easy
 
 - Briefly, you will have to download NetMHCpan, NetMHCIIpan 
 and GibbsCluster from DTU Health Tech. Once that is done you will download [this installation script for
-MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place is in a folder 
-with the downloads. After that, all you have to do is run the script and the installer should take care of the rest.
+MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh) (right-click and choose 
+"save file as") and place is in a folder with the downloads. After that, all you have to do is run the 
+script and the installer should take care of the rest.
 - See the **Easy (automated) installation** section under **Contents** below.
 
 **The not-so-easy way:**
