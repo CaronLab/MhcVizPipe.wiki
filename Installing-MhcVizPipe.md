@@ -20,6 +20,20 @@ It's easy!
     ```
    
 
-It might chug for a bit. When it is done, **BOOM!** You should have a fully functional installation of MhcVizPipe!
+It might chug for a bit. When it is done, you should have a fully functional installation of MhcVizPipe!
+- NOTE: if you encounter an error about permission like:
+    ```
+    ERROR: Could not install packages due to an EnvironmentError: [Errno 13] Permission denied:
+    ```
+    Try using one of the following commands:
+    ```
+    pip3 install --user MhcVizPipe
+    ```
+    OR
+    ```
+    sudo pip3 install MhcVizPipe
+    ```
+    The first option installs MhcVizPipe only for your user. In the second, you give pip elevated privileges to carry
+    out the installation.
 
 Now you are ready to [run MVP for the first time](https://github.com/CaronLab/MhcVizPipe/wiki/Running-and-setting-up-MhcVizPipe).

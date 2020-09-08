@@ -27,8 +27,7 @@ You need to open the application TextEdit to open the document.
         2. Then, untar it as in step 1.
 3. Now you’re good, you have all the required files for NetMHCpan4.0. Now you need to make some changes in the 
 netMHCpan program (or script) to indicate where your files will be stored.
-4. To do this, you need to open the script of the program. This is the file named netMHCpan (I know, it seems that all 
-the files and directory are named the same!). You need to open it with a text editor in order to change the script.
+4. To do this, you need to open the program script with a text editor (e.g. TextEdit).
     1. Go to Downloads/netMHCpan4.0/netMHCpan. Right-click it and choose "Open with" and open it with TextEdit 
     or Text Editor or something similar.
 5. Once the file opened, go under the section GENERAL SETTINGS: CUSTOMIZE TO YOUR SITE. There are 2 lines of code 
@@ -46,7 +45,7 @@ into this: setenv  TMPDIR  $NMHOME/tmp
         2. Save your change (cmd+S or ctrl+s)
     5. Make sure the tmp folder exists, because the programs aren't smart enough to make it for you if it doesn't. 
     So for the above example, you would create a folder called "tmp" inside your NetMHCpan directory.
-        2. For example, go to /Users/isasirois/Downloads/netMHCpan-4.0 and create a folder there named tmp
+        2. For example, go to ~/Downloads/netMHCpan-4.0 and create a folder there named tmp
 6. You can now close the netMHCpan file. Now you need to copy it in the bin.
     1. Go to Finder and click on Go to.  In the black space, type: /usr/local/bin (hit enter). 
     Copy your netMHCpan file that you just modified right there.  
@@ -56,18 +55,17 @@ into this: setenv  TMPDIR  $NMHOME/tmp
 1. To be sure that the netMHCPan4.0 is well installed, you need to do a test. This is also indicated in the netMHCpan4.0.readme file under the third section called: ‘ In the ‘netMHCpan-4.0/test’ directory test the software:’
 2. Open your Terminal (Go to Finder/Applications/Utilities/Terminal or via your Launchpad) 
     1. You need to indicate to the terminal which directory it should open.  Type:
-        1. `cd /Users/isasirois/Downloads/NetMHCpan-4.0/test`
+        1. `cd /Users/isasirois/Downloads/NetMHCpan-4.0/test` and hit enter.
             - Be sure to replace the path with the path to the NetMHCpan-4.0 test folder on YOUR computer.
             - Note there is a space between "cd" and "/"
 3. Then type or copy-paste: 
     1. `../netMHCpan -p test.pep > test.pep.myout` and hit enter.
-4. Go in your Test directory via your Finder and open the file test.pep.myout (excel file) and the test.pep.out. The content of these files should be identical if your software is well installed.
-5. Repeat section 3.i with the following instruction:
-    1. `../netMHCpan test.fsa > test.fsa.myout`
-6. Go in your Test directory via your Finder and open the file test.fsa and the test.fsa.myout. The content of these files should be identical if your software is well installed.
-7. Repeat section 3.i with the following instruction:
-    1. `../netMHCpan -hlaseq B0702.fsa -p test.pep > test.pep_userMHC.myout`
-8. Go in your Test directory via your Finder and open the file test.pep_userMHC.myout and NetMHCpan_out.xls. These files should be identical if your software is well installed.
+    1. `../netMHCpan test.fsa > test.fsa.myout` and hit enter.
+    1. `../netMHCpan -hlaseq B0702.fsa -p test.pep > test.pep_userMHC.myout` and hit enter.
+4. Go into the Test directory via your Finder and open the files with the .out and .myout extensions. At the top of each 
+file will be a lengthy header with all the parameters and settings which were used. Under that there will be a table. For
+each pair of files (your test file and the one provided as a comparison, e.g. test.fsa.out and test.fsa.myout), the 
+values in the tables should be identical or nearly identical.
 
 Congratulations!  NetMHCpan is installed and functional! 
 
@@ -87,9 +85,8 @@ folders to download and the name of the test files.
         1. Copy this file into the directory NetMHCIIpan-4.0 from step 1.
         2. Then, untar it as in step 1.
 3. Now you’re good, you have all the required files for NetMHCIIpan4.0. Now you need to make some changes in the 
-netMHCpan program (or script) to indicate where your files will be stored.
-4. To do this, you need to open the script of the program. This is the file named netMHCpan (I know, it seems that all 
-the files and directory are named the same!). You need to open it with a text editor in order to change the script.
+netMHCIIpan program (or script) to indicate where your files will be stored.
+4. To do this, you need to open the program script with a text editor (e.g. TextEdit).
     1. Go to Downloads/netMHCIIpan4.0/netMHCIIpan. Right-click it and choose "Open with" and open it with TextEdit 
     or Text Editor or something similar.
 5. Once the file opened, go under the section GENERAL SETTINGS: CUSTOMIZE TO YOUR SITE. There are 2 lines of code 
@@ -107,7 +104,7 @@ into this: setenv  TMPDIR  $NMHOME/tmp
         2. Save your change (cmd+S or ctrl+s)
     5. Make sure the tmp folder exists, because the programs aren't smart enough to make it for you if it doesn't. 
     So for the above example, you would create a folder called "tmp" inside your NetMHCIIpan directory.
-        2. For example, go to /Users/isasirois/Downloads/netMHCpan-4.0 and create a folder there named tmp
+        2. For example, go to ~/Downloads/netMHCpan-4.0 and create a folder there named tmp
 6. You can now close the netMHCIIpan file. Now you need to copy it in the bin.
     1. Go to Finder and click on Go to.  In the black space, type: /usr/local/bin (hit enter). 
     Copy your netMHCIIpan file that you just modified right there.  
@@ -117,24 +114,19 @@ into this: setenv  TMPDIR  $NMHOME/tmp
 1. To be sure that the netMHCIIPan4.0 is well installed, you need to do a test. This is also indicated in the netMHCpan4.0.readme file under the third section called: ‘ In the ‘netMHCIIpan-4.0/test’ directory test the software:’
 2. Open your Terminal (Go to Finder/Applications/Utilities/Terminal or via your Launchpad) 
     1. You need to indicate to the terminal which directory it should open.  Type:
-        1. `cd /Users/isasirois/Downloads/NetMHCIIpan-4.0/test`
+        1. `cd ~/Downloads/NetMHCIIpan-4.0/test` and hit enter.
             - Be sure to replace the path with the path to the NetMHCIIpan-4.0 test folder on YOUR computer.
             - Note there is a space between "cd" and "/"
 3. Then type or copy-paste: 
     1. `../netMHCIIpan -f example.fsa -a DRB1_0101 > example.fsa.myout` and hit enter.
-4. Go in your Test directory via your Finder and open the file example.fsa.myout (excel file) and the example.fsa.out. The content of these files should be identical if your software is well installed.
-5. Repeat section 3.i with the following instruction:
-    1. `../netMHCIIpan -f example.pep -inptype 1 -a DRB1_0101 > example.pep.myout`
-6. Go in your Test directory via your Finder and open the example.pep.myout and the example.pep.out. The content of these files should be identical if your software is well installed.
-7. Repeat section 3.i with the following instruction:
-    1. `../netMHCIIpan -f example.fsa -a H-2-IAb -s -u > example.fsa.sorted.myout`
-8. Go in your Test directory via your Finder and open the file example.fsa.sorted.myout and example.fsa.sorted.out. These files should be identical if your software is well installed.
-7. Repeat section 3.i with the following instruction:
-    1. `../netMHCIIpan -f example.fsa -hlaseq DRB10101.fsa > example.fsa_hlaseq.myout`
-8. Go in your Test directory via your Finder and open the file example.fsa_hlaseq.myout and example.fsa_hlaseq.out. These files should be identical if your software is well installed.
-7. Repeat section 3.i with the following instruction:
-    1. `i.../netMHCIIpan -f example.fsa -hlaseqA alpha.dat -hlaseq beta.dat > example.fsa_hlaseq_A+B.myout`
-8. Go in your Test directory via your Finder and open the file example.fsa_hlaseq_A+B.myout and example.fsa_hlaseq_A+B.out. These files should be identical if your software is well installed.
+    1. `../netMHCIIpan -f example.pep -inptype 1 -a DRB1_0101 > example.pep.myout` and hit enter.
+    1. `../netMHCIIpan -f example.fsa -a H-2-IAb -s -u > example.fsa.sorted.myout` and hit enter.
+    1. `../netMHCIIpan -f example.fsa -hlaseq DRB10101.fsa > example.fsa_hlaseq.myout` and hit enter.
+    1. `i.../netMHCIIpan -f example.fsa -hlaseqA alpha.dat -hlaseq beta.dat > example.fsa_hlaseq_A+B.myout` and hit enter.
+4. Go into the Test directory via your Finder and open the files with the .out and .myout extensions. At the top of each 
+file will be a lengthy header with all the parameters and settings which were used. Under that there will be a table. For
+each pair of files (your test file and the one provided as a comparison, e.g. example.fsa.out and example.fsa.myout), the 
+values in the tables should be identical or nearly identical.
 
 Congratulations!  NetMHCIIpan is installed and functional!
 
@@ -148,8 +140,7 @@ The installation for GibbsCluster is also quite similar to netMHCpan. There are 
         2. In Linux, the archive will open and you will see a folder inside called GibbsCluster-2.0. Drag the folder out
         into your downloads directory.
 2. Now you need to make some changes in the GibbsCluster program (or script) to indicate where your files will be stored.
-3. To do this, you need to open the script of the program. This is the file named gibbscluster (I know, it seems that all 
-the files and directory are named the same!). You need to open it with a text editor in order to change the script.
+3. To do this, you need to open the program script with a text editor (e.g. TextEdit).
     1. Go to Downloads/GibbsCluster-2.0/gibbscluster. Right-click it and choose "Open with" and open it with TextEdit 
     or Text Editor or something similar.
 4. Once the file opened, go under the section GENERAL SETTINGS: CUSTOMIZE TO YOUR SITE. There are 2 lines of code 
@@ -168,14 +159,16 @@ to change to indicate where your files will go:
 1. To be sure that the GibbsCluster2.0 is well installed, you need to do a test. This is also indicated in the gibbscluster-2.0.readme file under INSTALLATION step 3.
 2. Open your Terminal (Go to Finder/Applications/Utilities/Terminal or via your Launchpad) 
     1. You need to indicate to the terminal which directory it should open.  Type:
-        1. `cd /Users/isasirois/Downloads/GibbsCluster-2.0/test`
+        1. `cd ~/Downloads/GibbsCluster-2.0/test` and hit enter.
             - Be sure to replace the path with the path to the GibbsCluster-2.0 test folder on YOUR computer.
             - Note there is a space between "cd" and "/"
 3. Then type or copy-paste: 
     1. `../gibbscluster -f test.pep -P gibbs > test.pep.myout` and hit enter.
     2. `../gibbscluster -f small.pep -P gibbs -C -I 1 -D 5 -g1-4 -S3 > small.pep.myout` and hit enter.
-4. Go in your Test directory via your Finder and open the file test.pep.myout (excel file) and the test.pep.out. The content of these files should be identical if your software is well installed.
-4. Now open the other files small.pep.myout (excel file) and the small.pep.out. The content of these files should also be identical if your software is well installed.
+4. Go into the Test directory via your Finder and open the files with the .out and .myout extensions. At the top of each 
+file will be a lengthy header with all the parameters and settings which were used. Under that there will be a table. For
+each pair of files (your test file and the one provided as a comparison, e.g. test.fsa.out and test.fsa.myout), the 
+values in the tables should be identical or nearly identical.
 
 Congratulations!  GibbsCluster is installed and functional!
 

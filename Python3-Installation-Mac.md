@@ -10,10 +10,14 @@ Pip (which will be used later to install MhcVizPipe). To check this:
     2. Open Launchpad and type Terminal in the search box
     
 2. Verify if you have Python 3.7 or 3.8 and Pip3 (2 options):
-    1. In the terminal, type: Python3 (than hit enter) or Pip3 (than hit enter)
+    1. In the terminal, type: Python3 (then hit enter) followed by Pip3 (then hit enter)
         1. If it returns the good version of Python, good. You got it. You can skip ahead to
          [**Installing third-party software**](https://github.com/CaronLab/MhcVizPipe/wiki/Installation-of-third-party-software).
          If not, go on to step 3 to install it.
+            - Note: It is possible that MacOS will prompt you to install Python3 when you enter `python3` in the terminal.
+            If this does, you can follow the instructions. After it is installed, you will be inside Python running 
+            through the terminal. You will want to exit Python and then repeat step 2.i to confirm Pip is also 
+            properly installed. Type `exit()` and hit enter to return to the normal terminal, the repeat step 2.i.
     2. You can also directly look in the bin (a strange place in the brain of the computer where all the programs
     can be seen):
         1. Go to Finder and click on Go to. In the black space, type: /usr/local/bin (hit enter).
