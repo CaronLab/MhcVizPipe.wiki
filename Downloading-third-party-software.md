@@ -7,8 +7,8 @@ You need to download the following software from DTU Health Tech for MVP to work
 
 1. The programs can be downloaded by clicking on the "Downloads" tabs on the following pages:
 
-    - GibbsCluster2.0: [https://services.healthtech.dtu.dk/service.php?GibbsCluster-2.0](https://services.healthtech.dtu.dk/service.php?GibbsCluster-2.0)
-    - NetMHCpan (4.0 or 4.1): [https://services.healthtech.dtu.dk/service.php?NetMHCpan-4.1](https://services.healthtech.dtu.dk/service.php?NetMHCpan-4.1)
+    - GibbsCluster2.0f: [https://services.healthtech.dtu.dk/service.php?GibbsCluster-2.0](https://services.healthtech.dtu.dk/service.php?GibbsCluster-2.0)
+    - NetMHCpan (4.0a or 4.1b): [https://services.healthtech.dtu.dk/service.php?NetMHCpan-4.1](https://services.healthtech.dtu.dk/service.php?NetMHCpan-4.1)
     - NetMHCIIpan4.0: [https://services.healthtech.dtu.dk/service.php?NetMHCIIpan-4.0](https://services.healthtech.dtu.dk/service.php?NetMHCIIpan-4.0)
 
     You will have several versions of each tool to choose from. For the version numbers, use what is indicated in the
