@@ -47,7 +47,7 @@ into this: setenv  TMPDIR  $NMHOME/tmp
     5. Make sure the tmp folder exists, because the programs aren't smart enough to make it for you if it doesn't. 
     So for the above example, you would create a folder called "tmp" inside your NetMHCpan directory.
         2. For example, go to /Users/isasirois/Downloads/netMHCpan-4.0 and create a folder there named tmp
-6. You can now close the netMHCpan file. You need to copy it in the bin.
+6. You can now close the netMHCpan file. Now you need to copy it in the bin.
     1. Go to Finder and click on Go to.  In the black space, type: /usr/local/bin (hit enter). 
     Copy your netMHCpan file that you just modified right there.  
 
@@ -108,7 +108,7 @@ into this: setenv  TMPDIR  $NMHOME/tmp
     5. Make sure the tmp folder exists, because the programs aren't smart enough to make it for you if it doesn't. 
     So for the above example, you would create a folder called "tmp" inside your NetMHCIIpan directory.
         2. For example, go to /Users/isasirois/Downloads/netMHCpan-4.0 and create a folder there named tmp
-6. You can now close the netMHCIIpan file. You need to copy it in the bin.
+6. You can now close the netMHCIIpan file. Now you need to copy it in the bin.
     1. Go to Finder and click on Go to.  In the black space, type: /usr/local/bin (hit enter). 
     Copy your netMHCIIpan file that you just modified right there.  
 
@@ -159,13 +159,13 @@ to change to indicate where your files will go:
     2. setenv  GIBBS   <b>/Users/isasirois/Downloads/</b>GibbsCluster-2.0
         1. You just need to change what is in bold, i.e. your personal location
         2. Save your change (cmd+S or ctrl+s)
-5. You can now close the gibbscluster file. You need to copy it in the bin.
+5. You can now close the gibbscluster file. Now you need to copy it in the bin.
     1. Go to Finder and click on Go to.  In the black space, type: /usr/local/bin (hit enter). 
-    Copy your netMHCIIpan file that you just modified right there.
+    Copy your gibbscluster file that you just modified right there.
     
-###### Testing NetMHCIIpan
+###### Testing GibbsCluster
 
-1. To be sure that the netMHCIIPan4.0 is well installed, you need to do a test. This is also indicated in the netMHCpan4.0.readme file under the third section called: ‘ In the ‘netMHCIIpan-4.0/test’ directory test the software:’
+1. To be sure that the GibbsCluster2.0 is well installed, you need to do a test. This is also indicated in the gibbscluster-2.0.readme file under INSTALLATION step 3.
 2. Open your Terminal (Go to Finder/Applications/Utilities/Terminal or via your Launchpad) 
     1. You need to indicate to the terminal which directory it should open.  Type:
         1. `cd /Users/isasirois/Downloads/GibbsCluster-2.0/test`
