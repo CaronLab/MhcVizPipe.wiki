@@ -22,4 +22,4 @@ It's easy!
 
 It might chug for a bit. When it is done, **BOOM!** You should have a fully functional installation of MhcVizPipe!
 
-Now you are ready to [run MVP for the first time](https://github.com/CaronLab/MhcVizPipe/wiki/Setting-up-MhcVizPipe).
+Now you are ready to [run MVP for the first time](https://github.com/CaronLab/MhcVizPipe/wiki/Running-and-setting-up-MhcVizPipe).
