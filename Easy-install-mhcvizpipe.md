@@ -15,6 +15,8 @@ Here is the **quick version** of the installation steps:
 1. Right-click and choose "save link as" to download [this installation script](https://github.com/CaronLab/MhcVizPipe/raw/master/MhcVizPipe_install.sh) and place
 it in the same directory as your download files from [the previous section](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software).
 2. Open a terminal and navigate to this directory
+    - Example: Invoke the following command (i.e. type it and hit enter): `cd \Users\isoiris\Downloads\MVP_Tools`,
+    where you would replace `\Users\isoiris\Downloads\MVP_Tools` with the path to the directory on your computer.
 3. (Mac OS users only) Invoke this command: `xattr -dr com.apple.quarantine MhcVizPipe_install.sh`
     - In case the system flags the file as coming from an unverified developer
 4. Invoke this command: `chmod +x ./MhcVizPipe_install.sh`
@@ -45,23 +47,22 @@ on most Linux and Mac systems:
     2. Open a new terminal window
         - In Linux, use the ctrl+alt+t shortcut
         - On a Mac, use Spotlight to search for terminal and then open it
-    3. In the terminal type "cd ".
-        - Do not hit enter yet.
+    3. In the terminal type `cd ` plus a space after it. Do not hit enter.
         - Note that there is a space after "cd".
         - The terminal will look something like this:
         
             ```
-            % cd 
-          ```
+            cd 
+            ```
             
     4. In your file browser, find the folder that have all your downloads and the install script in it.
     5. Drag the folder into the terminal, just as if you were dragging it into another folder.
         - The path to the folder will appear in the terminal after the "cd ". It should now look something
-        like this:
+        like this (with the path replaced by the path on your own computer):
         
             ```
-            % cd '~/Home/Documents/mhc_tools'
-          ```
+            cd '~/Home/Documents/mhc_tools'
+            ```
     6. Hit enter!
         - Now that folder is open inside your terminal
 3. Now you need to enter two or three commands into the terminal:
@@ -78,15 +79,15 @@ on most Linux and Mac systems:
         1. Now the terminal should look something like:
         
             ```
-            % chmod +x ./MhcVizPipe_install.sh
-           ```
+            chmod +x ./MhcVizPipe_install.sh
+            ```
         2. Hit enter
             - Nothing will seem to happen, but what this does is allow you to execute the file from the command line.
     3. Type or copy-paste the following command: ./MhcVizPipe_install.sh
         1. Now the terminal should look like:
         
             ```
-            % ./MhcVizPipe_install.sh
+            ./MhcVizPipe_install.sh
            ```
             
         2. Hit enter
