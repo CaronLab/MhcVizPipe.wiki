@@ -7,6 +7,10 @@ the tool to be simple to install. Note that the installation is going to involve
 you need to do there are pretty simple and shouldn't be too bad even if you are inexperienced using
 the terminal. We will give you step-by-step help.
 
+Note that MVP runs natively on Linux and Mac systems. If you have a Windows computer, you can follow
+[these instructions](https://github.com/CaronLab/MhcVizPipe/wiki/Windows-installation) to install it using the
+Windows Subsystem for Linux.
+
 There are two ways to install MhcVizPipe: the **easy** way and the **not-so-easy** way:
 
 **The easy way:**
