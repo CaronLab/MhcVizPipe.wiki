@@ -3,7 +3,7 @@
 It is possible to install and run MhcVizPipe on a Windows 10 computer, but it requires a few extra steps.
 
 This installation procedure was tested on a Windows 10 computer with WSL1 (WSL is the Windows Subsystem for Linux). 
-If you are already using WSL and aren't sure if you are using WSL1 or WSL2, this link
+If you are already using WSL and aren't sure if you are using WSL1 or WSL2, the following link
 has some useful information on this, as well as how to use a specific version of WSL:
 https://docs.microsoft.com/en-us/windows/wsl/install-win10
 
