@@ -2,8 +2,13 @@
 
 It is possible to install and run MhcVizPipe on a Windows 10 computer, but it requires a few extra steps.
 
-This installation procedure was testing on a Windows 10 computer with WSL 1. WSL is the Windows Subsystem for Linux. If
-you have WSL 2 installed see the note below.
+This installation procedure was tested on a Windows 10 computer with WSL1 (WSL is the Windows Subsystem for Linux). 
+If you are already using WSL and aren't sure if you are using WSL1 or WSL2, this link
+has some useful information on this, as well as how to use a specific version of WSL:
+https://docs.microsoft.com/en-us/windows/wsl/install-win10
+
+If you have not used WSL before, it is most likely that it is not yet set up on your computer. The following 
+instructions will help you install WSL1.
 
 ##### Acquire Third-Party Software
 1. Download the files for NetMHCpan, NetMHCIIpan and GibbsCluster by following the instructions in in the 
@@ -57,22 +62,23 @@ tools by invoking the following command:
    cd /mnt/c/Users/Me/Downloads/mvp_files
    ```
 
-3. Invoke chmod +x ./MhcVizPipe_install.sh
-4. Invoke./MhcVizPipe_install.sh
+3. Invoke `chmod +x ./MhcVizPipe_install.sh`
+4. Invoke `./MhcVizPipe_install.sh`
 5. Answer y to all prompted questions
 6. Wait for automated installation to finish
 
 ##### UsingMhcVizPipe
 1. Open the Ubuntu app either from the Microsoft Store or from the start menu
-2. Invoke MhcVizPipe
+2. Invoke `MhcVizPipe`
 3. Open a web browser of your choice (e.g. Firefox, Chrome, Microsoft Edge, etc.) and navigate to
 http://localhost:8080/
 
 ##### Accessing the temp folder of MhcVizPipe
 1. Open the Windows File Explorer
-2. In the path type \\wsl$\Ubuntu\tmp\mhcvizpipe
+2. In the path type `\\wsl$\Ubuntu\tmp\mhcvizpipe`
 3. Press Enter
 
+<!---
 ### Note on WSL 2
 
 If you have WSL 2, it is possible you will need to modify the installation procedure some. WSL 2 does not handle 
@@ -81,7 +87,7 @@ and installation script into the Linux filesystem before running the installer. 
 the above instructions. Then use these instructions to place all the installation files inside the Linux filesystem.
 
 1. Open the Windows File Explorer
-2. In the path type \\wsl$\Ubuntu\home
+2. In the path type `\\wsl$\Ubuntu\home`
 3. Press Enter
     1. You should see a folder with the user name you chose when installing the Ubuntu system
 4. Open the folder with your username
@@ -92,4 +98,5 @@ the above instructions. Then use these instructions to place all the installatio
     1. In **step 2**, use the following command to navigate to the correct folder:
         ```
        cd ~/mvp_tools
-       ``` 
+       ```
+-->
