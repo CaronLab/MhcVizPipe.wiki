@@ -1,5 +1,7 @@
 # Installing third-party software
 
+This page provides step-by-step instructions for how to install NetMHCpan, NetMHCIIpan and GibbsCluster.
+
 ### Downloads
 You should have downloaded the following software from DTU Health Tech:
 - NetMHCpan4.0 (or you could choose 4.1)
