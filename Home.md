@@ -1,5 +1,7 @@
 # Welcome to the MhcVizPipe (MVP) wiki!
 
+## NOTE: We are updating the installation processing for MhcVizPipe, so the easy installation instructions found below are currently out of date and likely to fail. We will update the wiki soon.
+
 This guide will help you install MhcVizPipe (MVP) and all its dependencies as well as start it up and
 use it for the first time. We have designed 
 the tool to be simple to install. Note that the installation is going to involve opening up a terminal/console 
