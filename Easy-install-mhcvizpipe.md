@@ -35,7 +35,6 @@ experiments such as mining peptide lists for novel motifs. When you are ready, y
 
 5. Now you should be seeing MhcVizPipe for the first time.
     - If you want, you can bookmark the page that is running MVP. It will be the same address every
-    time you start the program unless you or someone else changes the server parameters in the settings
-    (see below).
+    time you start the program unless you or someone else changes the server parameters in the settings.
     
 You can now continue to learn how to [use MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Usage).
