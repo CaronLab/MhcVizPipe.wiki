@@ -1,5 +1,8 @@
 # Installing MhcVizPipe in Windows
 
+**NOTE: The installation isntructions below won't work for the new packaging of MhcVizPipe. We expect the new
+version will still work using the Windows Subsystem for Linux, but we have not had a chance to do any testing yet.**
+
 It is possible to install and run MhcVizPipe on a Windows 10 computer, but it requires a few extra steps.
 
 This installation procedure was tested on a Windows 10 computer with WSL1 (WSL is the Windows Subsystem for Linux). 
