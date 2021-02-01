@@ -2,21 +2,18 @@
 
 #### Starting MhcVizPipe
 
-1. From the terminal type in the following:
+1. From the terminal type in the following and hit enter:
     ```
     python3 -m MhcVizPipe.gui
     ```
-   Don't forget to hit enter. Also, don't forget the `-m`, because then it won't work.
 
-    Actually... don't forget any of it! Write it down.
-
-2. A nice little welcome message should pop up.
+2. A welcome message should pop up.
 Somewhere in that message, you will find a web-link. Open it up!
-(note, you probably will have to right-click it to open it).
+(note, you probably will have to right-click it to open it, or you can copy-paste it into your web browser).
 
 ![](images/terminal-at-run-time.png)
 
-3. Now you should be seeing MhcVizPipe for the first time, and it is running on your computer!
+3. Now you should be seeing MhcVizPipe for the first time.
     - If you want, you can bookmark the page that is running MVP. It will be the same address every
     time you start the program unless you or someone else changes the server parameters in the settings
     (see below).
@@ -32,8 +29,8 @@ upper-right corner of the screen.
     
     ![settings](images/settings-modal.png)
 
-2. If you used the automated installation script, or if you copied NetMHCpan, NetMHCIIpan and GibbsCluster to a 
-location in your PATH (e.g. /usr/local/bin), you will not need to change anything! It will already be set up to run. 
+2. If you are using the portable version of MhcVizPipe, or if you copied NetMHCpan, NetMHCIIpan and GibbsCluster to a 
+location in your PATH (e.g. /usr/local/bin), you should not need to change anything. It will already be set up to run. 
 In this case, you can skip down to **Overview of Settings** to see what they all mean and when you might want 
 to change some of them.
 
@@ -74,7 +71,7 @@ need to point them at the script files you edited in the
     to revert any changes you have made.
     
     - If you need to go back to the default settings, you can do so by clicking "Load Defaults". Note that the 
-    defaults will not be applied until you click "Done".
+    defaults will not be applied until you click "Done", so if you do it by accident you can just click "Cancel"
 
 #### Overview of Setttings
 **[DIRECTORIES]** - Under this section are the paths to the files which start NetMHCpan, NetMHCIIpan and GibbsCluster, 
@@ -98,10 +95,9 @@ Clustering is done using the Hobohm 1 algorithm.
 how many CPUs it uses. If it is -1, then the value is set to the number of CPUs in your computer.
 
 **[SERVER]** - 
-You shouldn't usually need to change these settings unless you are setting MVP to run over network,
-or if you have some conflict with a port on your computer
-and you need to change it.
+You shouldn't usually need to change these settings unless you are setting MVP to run over a local network,
+or if you have some conflict with a port on your computer and you need to change it.
 
 ## Go!
 
-Now you can [analyze samples with MVP!](https://github.com/CaronLab/MhcVizPipe/wiki/Usage)
+Now you can [analyze samples with MVP.](https://github.com/CaronLab/MhcVizPipe/wiki/Usage)

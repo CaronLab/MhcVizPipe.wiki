@@ -173,5 +173,3 @@ each pair of files (your test file and the one provided as a comparison, e.g. te
 values in the tables should be identical or nearly identical.
 
 Congratulations!  GibbsCluster is installed and functional!
-
-Once all the above software is installed and functional, you can go on to [Installing MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Installing-MhcVizPipe).
