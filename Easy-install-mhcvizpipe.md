@@ -6,13 +6,14 @@ You must first download NetMHCpan, NetMHCIIpan and GibbsCluster. If you have not
 [third-party downloads section](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software).
 
 - **Note:** You don't need to do a full installation of 
-the tools for MhcVizPipe to work. However, it would be a good idea to install them at some 
+NetMHCpan, NetMHCIIpan or GibbsCluster for MhcVizPipe to work. All you need to do is extract them to the correct 
+  location as described below. However, it would be a good idea to install them at some 
 point because MhcVizPipe does not show the full output of the tools, and you will want to run the tools yourself for 
-experiments such as mining peptide lists for novel motifs. When you are ready, you can follow our 
+experiments such as mining peptide lists for novel motifs. If you need help doing so, you can follow our 
 [installation instructions for the tools](https://github.com/CaronLab/MhcVizPipe/wiki/Installation-of-third-party-software.md). 
 
 
-## Installation
+## Installation of MhcVizPipe
 
 1. Download MhcVizPipe from the [releases section of this repository](https://github.com/CaronLab/MhcVizPipe/releases) 
    (choose the download which is appropriate for your operating system, i.e. either MacOS or Linux).
