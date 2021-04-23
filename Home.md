@@ -17,6 +17,10 @@ There are two ways to install MhcVizPipe:
    you need to do is download GibbsCluster, NetMHCpan and NetMHCIIpan and extract them into a directory called "tools" 
    inside the MhcVizPipe directory. This option is completely portable, e.g. you could move the program onto 
    a USB stick and use it on any compatible system.
+    - Because of system dependencies of the standalone Python distribution we are using, we cannot guarantee 
+    the portable package will work on every computer. However, we have tested in Ubuntu 16.04-20.04, LinuxMint 18, 
+      several versions of Mac OSX and using the Windows Subsystem for Linux, and generally have had no problems. If 
+      you encounter problems, please try option 2 below.
 2. Install MhcVizPipe into an existing Python environment and configure the settings to point to existing installations 
    of GibbsCluster, NetMHCpan and netMHCIIpan.
    
