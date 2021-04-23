@@ -13,8 +13,16 @@ Pip (which will be used later to install MhcVizPipe). To check this:
     1. Use this keyboard shortcut: `ctrl-alt-t`
     
 2. Verify if you have Python 3.7 or 3.8 and Pip3:
-    1. In the terminal, type: Python3 (than hit enter) and again type Pip3 (than hit enter)
-        1. If both show the good version of Python, good. You got it. You can skip ahead to
+    1. In the terminal, type (and then hit enter):
+       ```
+       python3
+       ```
+       and again type
+       ```
+       pip3
+       ```
+        (then hit enter)
+        1. If both show Python version 3.7 or higher, good. You can skip ahead to
          [**Installing third-party software**](https://github.com/CaronLab/MhcVizPipe/wiki/Installation-of-third-party-software).
          If not, go on to step 3 to install it.
          
@@ -31,6 +39,9 @@ Pip (which will be used later to install MhcVizPipe). To check this:
        ```
       sudo apt-get install python3
       ```
-   4. Verify that both Python3.7 (or higher) and Pip are now installed (see step 2).
-Congratulations! Python3.7 is installed! Go to the next step: 
+   4. Verify that both Python3.7 (or higher) and Pip are now installed (see step 2 above).
+    
+If you encounter problems, try consulting a [more in-depth guide](https://realpython.com/installing-python/).
+      
+Go to the next step: 
 [**Installing third-party software**](https://github.com/CaronLab/MhcVizPipe/wiki/Installation-of-third-party-software).
