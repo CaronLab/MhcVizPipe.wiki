@@ -1,6 +1,8 @@
 # Installation of Python (Mac OS)
 
-MhcVizPipe requires Python 3.7 or higher to run.
+MhcVizPipe requires Python 3.7 or higher to run. If you are using a recent Mac operating system, it is likely you  
+already meet this requirement. However, if you are unsure how to go about checking this, the following instructions 
+will help you check the version of Python on your system and install a new version if needed.
 
 It is quite possible that your Mac computer already has Python3.7 or or a higher version installed as well as
 Pip (which will be used later to install MhcVizPipe). To check this:

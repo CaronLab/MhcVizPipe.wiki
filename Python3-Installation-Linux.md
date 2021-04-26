@@ -1,6 +1,8 @@
 # Installation of Python3.7 (Linux)
 
-MhcVizPipe requires Python 3.7 or higher to run.
+MhcVizPipe requires Python 3.7 or higher to run. If you are using a recent Linux distribution, it is likely your system 
+already meets this requirement. However, if you are unsure how to go about checking this, the following instructions 
+will help you check the version of Python on your system and install a new version if needed.
 
 It is likely you have a Debian-based Linux distribution such as Ubuntu, and we will be giving you instructions 
 for that kind of system. If you use Cent OS, Fedora, or something else that is not Debian-based you should be able to find
