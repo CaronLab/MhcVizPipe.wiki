@@ -1,5 +1,10 @@
 # Running MhcVizPipe for the first time
 
+These instructions assume you have installed MhcVizPipe through `pip`. If you installed the standalone version, you 
+cannot start MhcVizPipe using the instructions under **Starting MhcVizPipe** below. The descriptions of the settings 
+are valid for both installations, though the paths to NetMHCpan, NetMHCIIpan and GibbsCLuster should not be changed 
+in the standalone version.
+
 #### Starting MhcVizPipe
 
 1. From the terminal type in the following and hit enter:

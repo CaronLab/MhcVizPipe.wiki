@@ -23,6 +23,9 @@ experiments such as mining peptide lists for novel motifs. If you need help doin
    2. There should now be three
    additional folders: `gibbscluster-2.0`, `netMHCIIpan-4.0`, and `netMHCpan-4.0` or `netMHCpan-4.1`.
 4. Now try running MhcVizPipe by double-clicking the `MhcVizPipe` executable file in the `MhcVizPipe` folder.
+    - **If you are using a Mac and are unable to open the program by double-clicking because Apple does not recognize 
+    it, try right-clicking the file and chosing "open" from the menu. You should then have the option to choose to 
+      run the file even though it is unsigned by Apple.**
     1. A terminal window should appear and the executable will start to download some required data files for 
     NetMHCpan and NetMHCIIpan:
        
