@@ -14,7 +14,7 @@ Pip (which will be used later to install MhcVizPipe). To check this:
 1. Open the Terminal: 
     1. Use this keyboard shortcut: `ctrl-alt-t`
     
-2. Verify if you have Python 3.7 or 3.8 and Pip3:
+2. Verify if you have Python 3.7 or higher and Pip3:
     1. In the terminal, type (and then hit enter):
        ```
        python3

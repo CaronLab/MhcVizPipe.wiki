@@ -22,7 +22,7 @@ virtual environments, we recommend you use one to avoid conflicts with other pac
     ```
    
 
-It might chug for a bit. When it is done, you should have a fully functional installation of MhcVizPipe.
+It might chug for a bit. When it is done, you should have a working installation of MhcVizPipe.
 - NOTE: if you encounter an error about permission like:
     ```
     ERROR: Could not install packages due to an EnvironmentError: [Errno 13] Permission denied:
