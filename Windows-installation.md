@@ -74,7 +74,7 @@ and want to be able to run Linux commands and programs on your system, you can a
 searching for `Ubuntu` in the Start menu.
    
 ## Download MhcVizPipe
-1. Download the latest Linux version of MhcVizPipe from https://github.com/CaronLab/MhcVizPipe/releases/latest (if you 
+1. Download the latest Windows version of MhcVizPipe from https://github.com/CaronLab/MhcVizPipe/releases/latest (if you 
    don't see the downloads section, click on **Assets** under the release)
    ![](images/release_assets.png)
    1. Be sure to choose the file with "Windows" in the name. The file extension should be `.zip`.
@@ -84,7 +84,7 @@ This will create a new folder called `MhcVizPipe`
 ## Download NetMHCpan, NetMHCIIpan and GibbsCluster
 1. Download the files for NetMHCpan, NetMHCIIpan and GibbsCluster by following the instructions in the 
 [third-party software section](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software). 
-**_When you download the tools, be sure to choose the "Linux" versions_**.
+**_When you download the tools, be sure to choose the "Linux" versions_**. There will not be Windows versions.
 2. Open the `MhcVizPipe` folder created above in **Download MhcVizPipe**. In it you will find a folder called `tools`.
 3. Place the downloaded NetMHCpan, NetMHCIIpan and GibbsCluster files into this `tools` folder. You do not need to 
 extract the files.
@@ -94,9 +94,12 @@ extract the files.
 2. If all goes well, the following will happen:
    1. The files you downloaded from DTU Health Tech will be extracted, creating three new folders in the `tools` 
 directory.
-   2. Some files required by NetMHCpan and NetMHCIIpan will be automatically downloaded. Note that this can sometimes
+   2. Some data files required by NetMHCpan and NetMHCIIpan will be automatically downloaded. Note that this can sometimes
 take a while depending on the quality of the connection to DTU Health Tech.
-   3. You will see a welcome screen for MhcVizPipe. The message will prompt you to open http://localhost:8080/ in your 
+   3. Because of some possible Windows issues with Linux links (similar to Windows shortcuts) in the NetMHCpan and 
+   NetMHCIIpan directory structure, some links to the data files will be replaced with hard copies of the files. This
+   can take a while, but it will only need to be done the first time to run the program.
+   4. You will see a welcome screen for MhcVizPipe. The message will prompt you to open http://localhost:8080/ in your 
 web browser. You can copy and paste it into your browser, or you might be able to right-click or ctrl+click the link 
 and choose to open it. This will open the graphical user interface for MhcVizPipe:  
    ![](.Windows-installation_images/mhcvizpipe-win-welcome.png)
