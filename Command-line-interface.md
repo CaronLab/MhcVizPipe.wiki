@@ -130,3 +130,6 @@ and in subsequent columns the alleles to use for each file. For example, the fol
 /path/to/file2.txt  HLA-A0201   HLA-B3501
 /path/to/file3.txt  HLA-A0101   HLA-B0702 HLA-C0701
 ```
+
+The resulting report will contain all the peptide files, and each file will have been processed using only it's 
+respective alleles.
