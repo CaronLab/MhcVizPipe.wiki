@@ -31,11 +31,17 @@ simple one-folder installation.
 environments and installing packages with `pip`, and you prefer to set things up yourself. **Option 2** is also useful if 
 you have existing installations of NetMHCpan, GibbsCluster and NetMHCIIpan and you would like to use those.
 
+Note that, while **option 2** should be possible on a Windows 10 system with WSL, we have not tested this. Windows 
+usage has only been tested using **option 1**.
+
 ## Contents
 
 ### Easy installation
-1. [Downloading third-party software](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software)
-2. [Installing MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Easy-install-mhcvizpipe)
+- Linux or macOS
+   1. [Downloading third-party software](https://github.com/CaronLab/MhcVizPipe/wiki/Downloading-third-party-software)
+   2. [Installing MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Easy-install-mhcvizpipe)
+- Windows
+   1. [Enable Windows Subsystem for Linux and install MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Windows-installation)
 
 ### Do-it-yourself installation
 1. Installing Python3 (if needed)
@@ -47,4 +53,5 @@ you have existing installations of NetMHCpan, GibbsCluster and NetMHCIIpan and y
 5. [Setting up MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Running-and-setting-up-MhcVizPipe)
 
 ### Using MhcVizPipe
-- [Usage](https://github.com/CaronLab/MhcVizPipe/wiki/Usage)
+- [Graphical interface usage](https://github.com/CaronLab/MhcVizPipe/wiki/Usage)
+- [Command line interface usage](https://github.com/CaronLab/MhcVizPipe/wiki/Command-line-interface)
