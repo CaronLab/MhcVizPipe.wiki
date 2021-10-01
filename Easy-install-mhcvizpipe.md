@@ -16,28 +16,30 @@ experiments such as mining peptide lists for novel motifs. If you need help doin
 ## Installation of MhcVizPipe
 
 1. Download MhcVizPipe from the [releases section of this repository](https://github.com/CaronLab/MhcVizPipe/releases) 
-   (choose the download which is appropriate for your operating system, i.e. either MacOS or Linux).
+   Choose the download which is appropriate for your operating system, i.e. either MacOS or Linux. (if you 
+   don't see the downloads section, click on **Assets** under the release) <br><br>
+        ![](images/release_assets.png) <br><br>
 2. Extract the archive to a location of your choosing. This should create a folder called `MhcVizpipe`
-3. Inside the `MhcVizPipe` folder, you should find a folder called `tools` in which there will be a few files.
-   1.  Into this `tools` folder extract the archives for NetMHCpan, NetMHCIIpan and GibbsCluster. 
-   2. There should now be three
-   additional folders: `gibbscluster-2.0`, `netMHCIIpan-4.0`, and `netMHCpan-4.0` or `netMHCpan-4.1`.
-4. Now try running MhcVizPipe by double-clicking the `MhcVizPipe` executable file in the `MhcVizPipe` folder.
+3. Inside the `MhcVizPipe` folder, you should find a folder called `tools` in which there will be a few files. <br><br>
+    ![](.Easy-install-mhcvizpipe_images/mvp_folder_contents.png)   <br><br>
+   1. Into this `tools` folder copy the archives for NetMHCpan, NetMHCIIpan and GibbsCluster:<br><br>
+    ![](.Easy-install-mhcvizpipe_images/tool_folder_contents.png)<br><br>
+5. Now try running MhcVizPipe by double-clicking the `MhcVizPipe` executable file in the `MhcVizPipe` folder.
     - **If you are using a Mac and are unable to open the program by double-clicking because Apple does not recognize 
     it, try right-clicking the file and chosing "open" from the menu. You should then have the option to choose to 
       run the file even though it is unsigned by Apple.**
     1. A terminal window should appear and the executable will start to download some required data files for 
-    NetMHCpan and NetMHCIIpan:
+    NetMHCpan and NetMHCIIpan: <br><br>
        
-       ![](images/downloading-data-files.png)
+       ![](images/downloading-data-files.png) <br><br>
     2. If there are any issues with the download, an error message will appear that will tell you
     how to download the files yourself and where to put them.
     2. Once the downloads are complete, a welcome message should appear. You will find a URL link in the message. To 
-       start the MhcVizPipe GUI, right-click the link or copy-paste it into your web browser.
+       start the MhcVizPipe GUI, right-click the link or copy-paste it into your web browser. <br><br>
        
-        ![](images/terminal-at-run-time.png)
+        ![](images/terminal-at-run-time.png) <br><br>
 
-5. Now you should be seeing MhcVizPipe for the first time.
+6. Now you should be seeing MhcVizPipe for the first time.
     - If you want, you can bookmark the page that is running MVP. It will be the same address every
     time you start the program unless you or someone else changes the server parameters in the settings.
     
