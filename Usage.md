@@ -10,7 +10,7 @@ using the "drag and drop" area, or clicking "Select a File".
 single file the filename will have been automatically entered into the sample name field, 
 but you are free to change it.
 
-3. Click the "LOAD DATA" button and the sample will show up under "Loaded data".
+3. Click the "LOAD DATA" button and the sample will show up in the table under "Loaded data".
 
 4. Add more samples as needed by repeating steps 1-3.
 
