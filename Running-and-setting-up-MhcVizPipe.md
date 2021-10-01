@@ -50,21 +50,12 @@ up the respective programs if they are in the PATH. If they aren't, then you
 need to point them at the script files you edited in the
 [installing third-party software section.](https://github.com/CaronLab/MhcVizPipe/wiki/Installation-of-third-party-software)
     - To set the location for each tool, you need to change the text on the right side of the equals signs 
-    (i.e. =). For example, to set the variable to find the examples from [installing third-party software section](https://github.com/CaronLab/MhcVizPipe/wiki/Installation-of-third-party-software):
+    (i.e. =). For example, to set the variable to find the examples from the [installing third-party software section](https://github.com/CaronLab/MhcVizPipe/wiki/Installation-of-third-party-software):
 
         ```
         netmhcpan path = /Users/isasirois/Downloads/netMHCpan-4.0/netMHCpan
         netmhciipan path = /Users/isasirois/Downloads/netMHCIIpan-4.0/netMHCIIpan
         gibbscluster path = /Users/isasirois/Downloads/GibbsCluster-2.0/gibbscluster
-        ```
-    
-    - You also need to specify which version of NetMHCpan is installed and a temp directory where MVP will keep 
-    temporary files like GibbsCluster and NetMHCpan output. The default for the temp directory is `/tmp/mhcvizpipe`,
-    which is fine to keep if you don't care where they go. However, note that /tmp gets cleaned out occasionally, such 
-    as when your computer restarts. Using our example, here is what these two settings should look like:
-        ```
-        netmhcpan version = 4.0
-        temp directory = /tmp/mhcvizpipe
         ```
 
     **IMPORTANT**
