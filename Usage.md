@@ -17,9 +17,13 @@ but you are free to change it.
 5. Using the drop-down "MHC class" menu, select the class of peptides you are analyzing 
 (i.e. class I or class II).
 
-6. Add alleles using the "Alleles" search box. Start typing an allele name and available 
-options will appear. Note that the format you enter must match the available list, so pay 
-attention to how the allele names are formatted. You may add any number of alleles.
+6. Add alleles using the "Alleles" search box.
+   - Start typing an allele name and available options will appear. Note that the format you enter 
+   must match the available list, so pay attention to how the allele names are formatted. You can choose up to six alleles.
+   - Once you have chosen the alleles for a sample, select the "allele" cell in for that sample in the table and
+   click the arrow button to the left of the allele search box to add those alleles to the sample.
+   - You can select more than one sample using the shift key. This way you can add alleles to more than one sample at
+   a time, if they share alleles.
 
 7. Optionally, use the text boxes above the "GO!" button to enter a general description 
 of the experiment and your name (if needed for your own bookkeeping).
@@ -29,7 +33,7 @@ Some possible fields are provided for you. Type the information in to the right 
 have something else you would like to add, just enter it in the same format (i.e. field name : info). 
 Any of the example fields that don't have information added to them won't be displayed in the report
 
-9. Click the "GO!" button to start your analysis! You will see a loading screen while 
-things are running, followed by a pop-up window with a link to the report.
+9. Click the "GO!" button to start your analysis. You will see a loading screen while 
+things are running, followed by a pop-up window with a link to the report and figures.
 
-    ![Usage](images/usage.png)
+![](images/usage.png)
