@@ -24,7 +24,8 @@ experiments such as mining peptide lists for novel motifs. If you need help doin
     ![](.Easy-install-mhcvizpipe_images/mvp_folder_contents.png)   <br><br>
    1. Into this `tools` folder copy the archives for NetMHCpan, NetMHCIIpan and GibbsCluster:<br><br>
     ![](.Easy-install-mhcvizpipe_images/tool_folder_contents.png)<br><br>
-5. Now try running MhcVizPipe by double-clicking the `MhcVizPipe` executable file in the `MhcVizPipe` folder.
+4. Now try running MhcVizPipe by double-clicking the `MhcVizPipe` executable file in the `MhcVizPipe` folder:<br><br>
+    ![](.Easy-install-mhcvizpipe_images/mvp_executable.png)<br><br>
     - **If you are using a Mac and are unable to open the program by double-clicking because Apple does not recognize 
     it, try right-clicking the file and chosing "open" from the menu. You should then have the option to choose to 
       run the file even though it is unsigned by Apple.**
@@ -39,8 +40,9 @@ experiments such as mining peptide lists for novel motifs. If you need help doin
        
         ![](images/terminal-at-run-time.png) <br><br>
 
-6. Now you should be seeing MhcVizPipe for the first time.
+5. Now you should be seeing MhcVizPipe for the first time: <br><br>
+    ![](.Easy-install-mhcvizpipe_images/GUI_starts.png) <br><br>
     - If you want, you can bookmark the page that is running MVP. It will be the same address every
     time you start the program unless you or someone else changes the server parameters in the settings.
     
-You can now continue to learn how to [use MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Usage).
+**You can now continue to learn how to [use MhcVizPipe](https://github.com/CaronLab/MhcVizPipe/wiki/Usage).**
